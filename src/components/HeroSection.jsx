@@ -32,7 +32,7 @@ const HeroSection = () => {
   }));
 
   return (
-    <section id="hero" className="relative min-h-screen bg-primary overflow-hidden flex items-center justify-center">
+    <section id="hero" className="relative min-h-screen bg-[url('/src/assets/images/Web_001.jpg')] bg-cover bg-center overflow-hidden flex items-center justify-center">
       {/* Animated Background Particles */}
       <div className="absolute inset-0">
         {particles?.map((particle) => (
@@ -60,7 +60,7 @@ const HeroSection = () => {
         ))}
       </div>
       {/* Gradient Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary/95 to-accent/10"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-primary/75 to-primary/75"></div>
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         {/* Animated Logo */}
         <motion.div

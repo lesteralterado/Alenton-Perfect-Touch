@@ -64,7 +64,7 @@ const Header = () => {
   const isActivePath = (path) => `#${activeSection}` === path;
 
   const Logo = () => (
-    <button onClick={() => handleScroll('hero')} className="flex items-center space-x-3 group">
+  <button onClick={() => handleScroll('hero')} className="flex items-center space-x-3 group cursor-pointer">
       <div className="relative">
         <img src={`${logo}`} alt="Logo" className="w-10 h-10 rounded-xl shadow-brand group-hover:shadow-brand-lg transition-all duration-300" />
         <div className="absolute -inset-1 bg-gradient-to-br from-primary/20 via-accent/20 to-brand-gold/20 rounded-xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
@@ -95,7 +95,7 @@ const Header = () => {
               <button
                 key={item?.path}
                 onClick={() => handleScroll(item?.path?.slice(1))}
-                className={`relative px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 group ${
+                className={`relative px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 group cursor-pointer ${
                   isActivePath(item?.path)
                     ? 'text-accent bg-accent/10' :'text-text-primary hover:text-accent hover:bg-accent/5'
                 }`}
@@ -136,7 +136,7 @@ const Header = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="lg:hidden p-2 rounded-lg text-text-primary hover:text-accent hover:bg-accent/5 transition-colors duration-300"
+            className="lg:hidden p-2 rounded-lg text-text-primary hover:text-accent hover:bg-accent/5 transition-colors duration-300 cursor-pointer"
             aria-label="Toggle mobile menu"
           >
             <Icon name={isMobileMenuOpen ? 'X' : 'Menu'} size={24} />
@@ -155,7 +155,7 @@ const Header = () => {
                     handleScroll(item?.path?.slice(1));
                     setIsMobileMenuOpen(false);
                   }}
-                  className={`flex items-center space-x-3 px-4 py-3 rounded-lg text-sm font-medium transition-all duration-300 ${
+                  className={`flex items-center space-x-3 px-4 py-3 rounded-lg text-sm font-medium transition-all duration-300 cursor-pointer ${
                     isActivePath(item?.path)
                       ? 'text-accent bg-accent/10 border-l-2 border-accent' :'text-text-primary hover:text-accent hover:bg-accent/5'
                   }`}

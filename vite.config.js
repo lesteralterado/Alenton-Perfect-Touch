@@ -59,9 +59,5 @@ export default defineConfig({
 
   // REPLACE 'your-repository-name' with your actual GitHub repository name
   // Example: if your repo is 'my-portfolio', use: base: '/my-portfolio/'
-  base: process.env.NODE_ENV === 'production'
-    ? (process.env.GITHUB_REPOSITORY
-        ? `/${process.env.GITHUB_REPOSITORY.split('/')[1]}/`
-        : '/alenton-perfect-touch/')  // ← CHANGE THIS to your repo name
-    : '/',
+  base: '/',
 })

@@ -92,6 +92,7 @@ const Button = React.forwardRef(({
     const renderFallbackButton = () => (
         <button
             className={cn(
+                'cursor-pointer',
                 buttonVariants({ variant, size, className }),
                 fullWidth && "w-full"
             )}
